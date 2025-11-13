@@ -30,3 +30,5 @@ with torch.no_grad():
     _, predicted = torch.max(output, 1)
 
 print(f"🧠 Prediction: {CLASSES[predicted.item()]}")
+
+
